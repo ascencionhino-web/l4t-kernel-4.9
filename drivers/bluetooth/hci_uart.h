@@ -93,9 +93,8 @@ struct hci_uart {
 	struct sk_buff		*tx_skb;
 	unsigned long		tx_state;
 
-	unsigned int		init_speed;
-	unsigned int		oper_speed;
-	bool			sco_over_pcm;
+	unsigned int init_speed;
+	unsigned int oper_speed;
 
 	u8			alignment;
 	u8			padding;
